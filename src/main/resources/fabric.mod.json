@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "crownmod",
+  "version": "1.0.0",
+  "name": "Dragon Crown",
+  "description": "Craft a crown from a dragon egg, a netherite helmet and 7 enchanted golden apples. Netherite protection plus permanent Speed II.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.crownmod.CrownMod"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
